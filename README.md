@@ -20,7 +20,7 @@ An exploratory data science project investigating driver performance, tyre degra
 
 [📊 Explore Analysis](notebooks/race_analysis.ipynb) &nbsp; • &nbsp;
 [📁 Project Structure](#-project-architecture) &nbsp; • &nbsp;
-[⚙️ Installation](#-requirements.txt) &nbsp; • &nbsp;
+[⚙️ Installation](#-requirements) &nbsp; • &nbsp;
 [📈 Key Findings](#-race-insights)
 
 </div>
