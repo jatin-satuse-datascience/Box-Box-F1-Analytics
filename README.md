@@ -262,11 +262,9 @@ BOX-BOX-F1-ANALYTICS/
 ├── outputs/
 │   └── plots/
 │       ├── 1_pace_ranking.png
-│       ├── 2_pace_vs_consistency.png
-│       ├── 3_strategy.png
-│       ├── 4_degradation.png
-│       ├── 5_position_trace.png
-│       └── 6_quali_vs_race.png
+│       ├── 2_strategy.png
+│       ├── 3_position_trace.png
+│       └── 4_quali_vs_race.png
 │
 ├── requirements.txt
 ├── README.md
@@ -282,54 +280,6 @@ BOX-BOX-F1-ANALYTICS/
 - Python 3.11 or newer
 - Git
 - Jupyter Notebook or JupyterLab
-
-### Installation
-
-```bash
-git clone https://github.com/<https://github.com/jatin-satuse-datascience>/BOX-BOX-F1-ANALYTICS.git
-
-cd BOX-BOX-F1-ANALYTICS
-
-python -m venv .venv
-```
-
-Activate the virtual environment:
-
-**Windows PowerShell**
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-**macOS / Linux**
-
-```bash
-source .venv/bin/activate
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run the analysis
-
-```bash
-jupyter lab
-```
-
-Open:
-
-```text
-notebooks/race_analysis.ipynb
-```
-
-Run all cells to reproduce the analysis.
-
-Generated outputs are saved in `data/processed/` and `outputs/plots/`.
-
----
 
 ## ⚠️ Limitations
 
